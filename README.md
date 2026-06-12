@@ -2,6 +2,7 @@
 
 An AppleScript utility for migrating QLab 5 workspaces to QLab 4 format.
 
+
 ## Overview
 
 This tool automates the process of converting a QLab 5 workspace to QLab 4 by:
@@ -23,6 +24,11 @@ This tool automates the process of converting a QLab 5 workspace to QLab 4 by:
 1. Open QLab 5 and load the workspace you want to migrate
 2. Open QLab 4 and create an empty destination workspace
 3. Run the script (execute or open with Script Editor)
+
+```
+osascript migrate-qlab5-to-qlab4.applescript
+```
+
 4. Confirm the source and destination workspaces in the dialog
 5. Review the migration report for any warnings or manual steps needed
 
